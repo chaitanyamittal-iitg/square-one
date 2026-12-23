@@ -4,7 +4,3 @@ matplotlib
 seaborn
 scikit-learn
 python-chess
-jupyter
-collections
-re
-chess
